@@ -1,0 +1,19 @@
+vi jenkinsfile
+pipeline {
+  agent any
+  stages {
+    stage('info') {
+      steps {
+        sh 'uname -a'
+        sh 'date'
+      }
+    }
+    stage('info') {
+      steps {
+        sh 'echo "Build successful"'
+      }
+    }
+  }
+}
+
+       
